@@ -1,0 +1,444 @@
+/* ============================================
+   Fredericks - Café & Bar | Responsive Styles
+   Mobile-first responsive design
+   ============================================ */
+
+/* ============================================
+   Tablet (max-width: 992px)
+   ============================================ */
+@media (max-width: 992px) {
+    /* Typography adjustments */
+    .hero-title {
+        font-size: 4rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.75rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    /* About section */
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        order: -1;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    /* Menu section */
+    .menu-categories {
+        grid-template-columns: 1fr;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Reviews */
+    .reviews-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .rating-overview {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    /* Contact */
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ============================================
+   Mobile (max-width: 768px)
+   ============================================ */
+@media (max-width: 768px) {
+    /* Base adjustments */
+    :root {
+        --spacing-lg: 3rem;
+        --spacing-xl: 4rem;
+    }
+
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    /* Navigation */
+    .nav-menu {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background-color: rgba(26, 26, 26, 0.98);
+        flex-direction: column;
+        gap: 0;
+        padding: var(--spacing-md);
+        transition: left 0.3s ease;
+        overflow-y: auto;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-menu li {
+        width: 100%;
+        border-bottom: 1px solid var(--color-dark-gray);
+    }
+
+    .nav-link {
+        display: block;
+        padding: 1rem;
+        font-size: 1.125rem;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .nav-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .nav-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .nav-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+
+    /* Hero section */
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .hero-tagline {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto var(--spacing-md);
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-hours {
+        font-size: 0.85rem;
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    /* Section headers */
+    .section-title {
+        font-size: 1.75rem;
+    }
+
+    .section-subtitle {
+        font-size: 1rem;
+    }
+
+    /* About section */
+    .about-text h3 {
+        font-size: 1.5rem;
+    }
+
+    .about-text p {
+        font-size: 1rem;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+
+    .about-stats {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+
+    /* Menu section */
+    .category-header h3 {
+        font-size: 1.25rem;
+    }
+
+    .menu-item {
+        padding: var(--spacing-sm);
+    }
+
+    /* Gallery */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    /* Lightbox controls */
+    .lightbox-close {
+        top: 1rem;
+        right: 1rem;
+        font-size: 1.5rem;
+        padding: 0.75rem;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+        font-size: 1.5rem;
+        padding: 0.75rem;
+    }
+
+    .lightbox-prev {
+        left: 0.5rem;
+    }
+
+    .lightbox-next {
+        right: 0.5rem;
+    }
+
+    /* Reviews */
+    .rating-overview {
+        width: 100%;
+    }
+
+    .rating-number {
+        font-size: 3rem;
+    }
+
+    .review-card h4 {
+        font-size: 1rem;
+    }
+
+    .review-text {
+        font-size: 0.9375rem;
+    }
+
+    /* Contact section */
+    .contact-map iframe {
+        height: 350px;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    /* Contact form */
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-section {
+        padding: var(--spacing-md);
+    }
+
+    .contact-form-section h3 {
+        font-size: 1.5rem;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-contact,
+    .footer-social {
+        text-align: center;
+    }
+
+    .footer-contact p {
+        justify-content: center;
+    }
+
+    .footer-social .social-icons {
+        justify-content: center;
+    }
+
+    /* Back to top button */
+    .back-to-top {
+        bottom: 1rem;
+        right: 1rem;
+        width: 45px;
+        height: 45px;
+        font-size: 1.25rem;
+    }
+}
+
+/* ============================================
+   Small Mobile (max-width: 480px)
+   ============================================ */
+@media (max-width: 480px) {
+    /* Hero section */
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.25rem;
+    }
+
+    .hero-tagline {
+        font-size: 0.9375rem;
+    }
+
+    /* Typography */
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .about-text h3 {
+        font-size: 1.25rem;
+    }
+
+    .category-header h3 {
+        font-size: 1.125rem;
+    }
+
+    /* Buttons */
+    .btn {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9375rem;
+    }
+
+    /* Cards */
+    .menu-category,
+    .review-card,
+    .info-card {
+        padding: var(--spacing-sm);
+    }
+
+    /* Footer */
+    .footer-brand h3 {
+        font-size: 1.5rem;
+    }
+
+    .footer h4 {
+        font-size: 1rem;
+    }
+}
+
+/* ============================================
+   Large Desktop (min-width: 1400px)
+   ============================================ */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .hero-title {
+        font-size: 6rem;
+    }
+
+    .hero-subtitle {
+        font-size: 2.5rem;
+    }
+
+    .section-title {
+        font-size: 3rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+@media print {
+    .navbar,
+    .hero-buttons,
+    .scroll-indicator,
+    .gallery-overlay,
+    .lightbox,
+    .contact-form-section,
+    .back-to-top,
+    .footer-social {
+        display: none !important;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    .hero-overlay {
+        background: rgba(0, 0, 0, 0.3);
+    }
+
+    a {
+        text-decoration: underline;
+        color: black;
+    }
+
+    .section-title {
+        page-break-after: avoid;
+    }
+
+    .menu-category,
+    .review-card,
+    .info-card {
+        page-break-inside: avoid;
+    }
+}
+
+/* ============================================
+   Accessibility Enhancements
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    :root {
+        --color-primary: #1a3a1f;
+        --color-secondary: #b8944e;
+    }
+
+    .btn {
+        border-width: 3px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    /* Optional: Add dark mode styles here if desired */
+    /* Currently using fixed color scheme for brand consistency */
+}

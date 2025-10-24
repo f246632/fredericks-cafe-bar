@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fredericks - Café & Bar im Wedding: Ihre Wohnzimmerbar mit köstlichem Frühstück, kreativen Cocktails und gemütlicher Atmosphäre. Cornelius-Fredericks-Str. 10, Berlin.">
+    <meta name="keywords" content="Fredericks, Café, Bar, Wedding, Berlin, Cocktails, Frühstück, Wohnzimmerbar, Freaky Freddy">
+    <meta name="author" content="Fredericks - Café & Bar">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Fredericks - Café & Bar | Wedding, Berlin">
+    <meta property="og:description" content="Ihre Wohnzimmerbar im Herzen des Wedding. Köstliches Frühstück, kreative Cocktails & gemütliche Atmosphäre.">
+    <meta property="og:image" content="images/optimized/hero-1.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/icons/favicon.png">
+
+    <title>Fredericks - Café & Bar | Wedding, Berlin</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Fredericks</h1>
+                <span class="nav-tagline">Café & Bar</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">Über Uns</a></li>
+                <li><a href="#menu" class="nav-link">Speisekarte</a></li>
+                <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                <li><a href="#reviews" class="nav-link">Bewertungen</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <picture class="hero-image">
+            <source media="(max-width: 768px)" srcset="images/optimized/hero-1-mobile.jpg">
+            <source media="(min-width: 769px)" srcset="images/optimized/hero-1.jpg">
+            <img src="images/optimized/hero-1.jpg" alt="Fredericks Café & Bar Exterior">
+        </picture>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Fredericks</h1>
+            <p class="hero-subtitle">Café & Bar</p>
+            <p class="hero-tagline">Ihre Wohnzimmerbar im Wedding</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Speisekarte</a>
+                <a href="#contact" class="btn btn-secondary">Reservieren</a>
+            </div>
+            <div class="hero-hours">
+                <i class="far fa-clock"></i>
+                <span>Mo 18:30-00:00 | Di-Do 18:00-00:00 | Fr-Sa 18:00-02:00 | So 16:00-00:00</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll to about section">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Über Uns</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Eine Geschichte von Nachbarschaft und Gemeinschaft</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Willkommen in Ihrer Wohnzimmerbar</h3>
+                    <p>
+                        Fredericks ist mehr als nur ein Café & Bar – es ist ein Treffpunkt für die Nachbarschaft im Herzen des Wedding.
+                        Seit 2018 sind wir in der ehemaligen Puppenwerkstatt in der Cornelius-Fredericks-Straße zu Hause,
+                        einer Straße, die nach dem antikolonialen Kämpfer benannt wurde – zufällig passend zu unserem Namen.
+                    </p>
+                    <p>
+                        Unser Inhaber Eddy hat hier eine gemütliche Atmosphäre geschaffen, die an ein elegantes Wohnzimmer erinnert:
+                        Vintage-Möbel, grüne Wände und schwarz-weiße Fotos aus dem Afrikanischen Viertel machen Fredericks zu
+                        einem besonderen Ort der Begegnung.
+                    </p>
+                    <p>
+                        Ob zum entspannten Frühstück, einem aromatischen Kaffee am Nachmittag oder kreativen Cocktails am Abend –
+                        bei uns fühlen Sie sich wie zu Hause.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-coffee"></i>
+                            <div>
+                                <h4>Perfekter Kaffee</h4>
+                                <p>Aromatisch zubereiteter Cappuccino und Kaffeespezialitäten</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-cocktail"></i>
+                            <div>
+                                <h4>Kreative Cocktails</h4>
+                                <p>Unser berühmter "Freaky Freddy" und großzügige Drinks</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-utensils"></i>
+                            <div>
+                                <h4>Köstliches Frühstück</h4>
+                                <p>Rührei mit Spinat und Feta, hausgemachtes Brot</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Gemütliche Atmosphäre</h4>
+                                <p>Vintage-Einrichtung und Wohnzimmer-Feeling</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <img src="images/optimized/interior-1.jpg" alt="Fredericks Interior" loading="lazy">
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">4.5</span>
+                            <span class="stat-label">TripAdvisor Rating</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">€10-20</span>
+                            <span class="stat-label">Pro Person</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2018</span>
+                            <span class="stat-label">Gegründet</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Speisekarte</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Von Frühstück bis Cocktails – bei uns werden Sie fündig</p>
+            </div>
+
+            <div class="menu-categories">
+                <!-- Breakfast -->
+                <div class="menu-category">
+                    <div class="category-header">
+                        <i class="fas fa-bread-slice"></i>
+                        <h3>Frühstück</h3>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Rührei mit Spinat & Feta</h4>
+                                <span class="item-badge">Beliebt</span>
+                            </div>
+                            <p>Cremiges Rührei mit frischem Spinat und Feta-Käse, serviert mit hausgemachtem Brot</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Hausgemachtes Brot</h4>
+                            </div>
+                            <p>Frisch gebacken jeden Morgen, perfekt zu Aufstrichen und Belag</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Berliner Frühstück</h4>
+                            </div>
+                            <p>Traditionelles Berliner Frühstück mit lokalen Spezialitäten</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coffee & Drinks -->
+                <div class="menu-category">
+                    <div class="category-header">
+                        <i class="fas fa-mug-hot"></i>
+                        <h3>Kaffee & Getränke</h3>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cappuccino</h4>
+                                <span class="item-badge">Perfekt zubereitet</span>
+                            </div>
+                            <p>Aromatisch und cremig – ein Genuss für Kaffeeliebhaber</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Hausgemachte Limonaden</h4>
+                            </div>
+                            <p>Erfrischende, selbstgemachte Limonaden mit frischen Zutaten</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Craft Beer</h4>
+                            </div>
+                            <p>Wechselnde Auswahl lokaler und internationaler Craft Biere</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cocktails -->
+                <div class="menu-category">
+                    <div class="category-header">
+                        <i class="fas fa-cocktail"></i>
+                        <h3>Cocktails</h3>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item featured-item">
+                            <div class="item-header">
+                                <h4>Freaky Freddy</h4>
+                                <span class="item-badge">Signature</span>
+                            </div>
+                            <p>Unser berühmter Signature Cocktail mit Rum und Kiwi – geheimes Rezept! Großzügig serviert.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Classic Cocktails</h4>
+                            </div>
+                            <p>Mojito, Caipirinha, Gin Tonic und mehr – klassisch und perfekt gemischt</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Saisonale Spezialitäten</h4>
+                            </div>
+                            <p>Kreative Cocktails passend zur Jahreszeit</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Snacks -->
+                <div class="menu-category">
+                    <div class="category-header">
+                        <i class="fas fa-cheese"></i>
+                        <h3>Snacks</h3>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Käse Nachos</h4>
+                            </div>
+                            <p>Knusprige Nachos mit geschmolzenem Käse und Dips</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Berliner</h4>
+                            </div>
+                            <p>Traditionelle Berliner Pfannkuchen – süß und lecker</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-note">
+                <p><i class="fas fa-info-circle"></i> Preise: ca. €10-20 pro Person | Vegetarische Optionen verfügbar | Sprechen Sie uns gerne auf Allergien an</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galerie</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Entdecken Sie die Atmosphäre von Fredericks</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-index="0">
+                    <img src="images/thumbnails/hero-1.jpg" alt="Fredericks Exterior at Night" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="images/thumbnails/gallery-1.jpg" alt="Bar Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="images/thumbnails/gallery-2.jpg" alt="Cozy Seating Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="images/thumbnails/interior-1.jpg" alt="Main Bar Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="images/thumbnails/interior-2.jpg" alt="Vintage Decor" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="images/thumbnails/interior-3.jpg" alt="Dining Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <img src="images/thumbnails/interior-4.jpg" alt="Bar Counter" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="7">
+                    <img src="images/thumbnails/ambiance-1.jpg" alt="Evening Atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="8">
+                    <img src="images/thumbnails/ambiance-2.jpg" alt="Welcoming Ambiance" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-prev" aria-label="Previous image">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-next" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <img id="lightbox-image" src="" alt="">
+    </div>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Bewertungen</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Was unsere Gäste sagen</p>
+            </div>
+
+            <div class="reviews-summary">
+                <div class="rating-overview">
+                    <div class="rating-number">4.5</div>
+                    <div class="rating-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>TripAdvisor Rating</p>
+                    <div class="rating-categories">
+                        <div class="rating-cat">
+                            <span>Essen</span>
+                            <div class="stars-small">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="rating-cat">
+                            <span>Service</span>
+                            <div class="stars-small">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="rating-cat">
+                            <span>Atmosphäre</span>
+                            <div class="stars-small">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-list">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="review-date">November 2023</span>
+                        </div>
+                        <h4>Eine der besten Frühstückslocations in Berlin</h4>
+                        <p class="review-text">
+                            "One of the best breakfast locations in Berlin. The scrambled eggs with spinach and feta are amazing,
+                            and the homemade bread is perfect. Cozy atmosphere and excellent coffee. Highly recommended!"
+                        </p>
+                        <div class="review-author">
+                            <i class="fas fa-user-circle"></i>
+                            <span>TripAdvisor Gast</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="review-date">Oktober 2023</span>
+                        </div>
+                        <h4>Großzügige Cocktails und entspannte Atmosphäre</h4>
+                        <p class="review-text">
+                            "Great neighborhood bar with generous cocktails. The Freaky Freddy is a must-try!
+                            Perfect place to relax after work or meet friends on weekends."
+                        </p>
+                        <div class="review-author">
+                            <i class="fas fa-user-circle"></i>
+                            <span>TripAdvisor Gast</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="review-date">September 2023</span>
+                        </div>
+                        <h4>Gemütliche Wohnzimmer-Atmosphäre</h4>
+                        <p class="review-text">
+                            "Love the living room vibe! Vintage furniture, friendly staff, and the green walls create
+                            such a welcoming atmosphere. It really feels like coming home."
+                        </p>
+                        <div class="review-author">
+                            <i class="fas fa-user-circle"></i>
+                            <span>TripAdvisor Gast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-cta">
+                <a href="https://www.tripadvisor.com/Restaurant_Review-g187323-d15151097-Reviews-Fredericks_Berlin.html" target="_blank" rel="noopener" class="btn btn-primary">
+                    <i class="fas fa-external-link-alt"></i> Alle Bewertungen auf TripAdvisor
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kontakt & Anfahrt</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Besuchen Sie uns im Wedding</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Adresse</h3>
+                        <p>
+                            Cornelius-Fredericks-Str. 10<br>
+                            13351 Berlin<br>
+                            Deutschland
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Fredericks%20-%20Caf%C3%A9%20%26%20Bar&query_place_id=ChIJxVh4sddTqEcRQgY3rQ3R_ys" target="_blank" rel="noopener" class="btn btn-secondary">
+                            <i class="fas fa-directions"></i> Routenplaner
+                        </a>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Telefon</h3>
+                        <p>
+                            <a href="tel:+4915788162886">01578 8162886</a>
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Öffnungszeiten</h3>
+                        <table class="hours-table">
+                            <tr>
+                                <td>Montag</td>
+                                <td>18:30 - 00:00</td>
+                            </tr>
+                            <tr>
+                                <td>Dienstag - Donnerstag</td>
+                                <td>18:00 - 00:00</td>
+                            </tr>
+                            <tr>
+                                <td>Freitag - Samstag</td>
+                                <td>18:00 - 02:00</td>
+                            </tr>
+                            <tr>
+                                <td>Sonntag</td>
+                                <td>16:00 - 00:00</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-subway"></i>
+                        <h3>Anfahrt</h3>
+                        <p>
+                            <strong>U-Bahn:</strong> U Seestraße<br>
+                            <strong>Lage:</strong> Im Herzen des Wedding / Afrikanisches Viertel
+                        </p>
+                    </div>
+
+                    <div class="info-card social-card">
+                        <i class="fas fa-share-alt"></i>
+                        <h3>Folgen Sie uns</h3>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/frederickscafebar" target="_blank" rel="noopener" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.facebook.com/frederickscafebar" target="_blank" rel="noopener" aria-label="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://www.tripadvisor.com/Restaurant_Review-g187323-d15151097-Reviews-Fredericks_Berlin.html" target="_blank" rel="noopener" aria-label="TripAdvisor">
+                                <i class="fab fa-tripadvisor"></i>
+                            </a>
+                        </div>
+                        <p class="social-stats">
+                            <i class="fab fa-instagram"></i> @frederickscafebar<br>
+                            <i class="fab fa-facebook"></i> 220 Likes
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2426.7778!2d13.3445!3d52.5495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a854d3b17858c5%3A0x2bffd10dad370642!2sFredericks%20-%20Caf%C3%A9%20%26%20Bar!5e0!3m2!1sen!2sde!4v1234567890"
+                        width="100%"
+                        height="500"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Fredericks Café & Bar Location">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-section">
+                <h3>Nachricht senden</h3>
+                <p>Haben Sie Fragen oder möchten Sie einen Tisch reservieren? Schreiben Sie uns!</p>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Betreff *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Bitte wählen...</option>
+                                <option value="reservation">Tischreservierung</option>
+                                <option value="event">Veranstaltung</option>
+                                <option value="general">Allgemeine Anfrage</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Nachricht *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Nachricht senden
+                    </button>
+                    <p class="form-note">
+                        <i class="fas fa-info-circle"></i>
+                        Für schnelle Reservierungen rufen Sie uns bitte direkt an:
+                        <a href="tel:+4915788162886">01578 8162886</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Fredericks</h3>
+                    <p>Café & Bar</p>
+                    <p class="footer-tagline">Ihre Wohnzimmerbar im Wedding</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Über Uns</a></li>
+                        <li><a href="#menu">Speisekarte</a></li>
+                        <li><a href="#gallery">Galerie</a></li>
+                        <li><a href="#reviews">Bewertungen</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i>
+                        Cornelius-Fredericks-Str. 10<br>
+                        13351 Berlin
+                    </p>
+                    <p>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+4915788162886">01578 8162886</a>
+                    </p>
+                    <p>
+                        <i class="fas fa-subway"></i>
+                        U Seestraße
+                    </p>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Folgen Sie uns</h4>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/frederickscafebar" target="_blank" rel="noopener" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/frederickscafebar" target="_blank" rel="noopener" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.tripadvisor.com/Restaurant_Review-g187323-d15151097-Reviews-Fredericks_Berlin.html" target="_blank" rel="noopener" aria-label="TripAdvisor">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                    <p class="footer-hours">
+                        <strong>Öffnungszeiten:</strong><br>
+                        Mo 18:30-00:00<br>
+                        Di-Do 18:00-00:00<br>
+                        Fr-Sa 18:00-02:00<br>
+                        So 16:00-00:00
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Fredericks - Café & Bar. Alle Rechte vorbehalten.</p>
+                <p>Website erstellt mit ❤️ für das Wedding-Viertel</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

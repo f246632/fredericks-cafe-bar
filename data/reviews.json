@@ -1,0 +1,87 @@
+{
+  "cafe_name": "Fredericks - Café & Bar",
+  "google_rating": "N/A",
+  "tripadvisor_rating": "4.5/5",
+  "total_reviews": 4,
+  "platforms": {
+    "tripadvisor": {
+      "rating": 4.5,
+      "total_reviews": 4,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g187323-d15151097-Reviews-Fredericks_Berlin.html",
+      "rank": "#5,031 of 6,985 restaurants in Berlin"
+    },
+    "facebook": {
+      "likes": 220,
+      "checkins": 114
+    },
+    "instagram": {
+      "handle": "@frederickscafebar",
+      "followers": 108,
+      "posts": 29
+    }
+  },
+  "rating_categories": {
+    "food": 5,
+    "service": 5,
+    "atmosphere": 5,
+    "value": 5
+  },
+  "price_range": "€10-20 per person",
+  "reviews": [
+    {
+      "platform": "TripAdvisor",
+      "author": "TripAdvisor Reviewer",
+      "rating": 5,
+      "date": "November 2023",
+      "title": "One of the best breakfast locations in Berlin",
+      "text": "One of the best breakfast locations in Berlin. The scrambled eggs with spinach and feta are amazing, and the homemade bread is perfect. Cozy atmosphere and excellent coffee. Highly recommended!",
+      "verified": true,
+      "helpful_count": 12
+    },
+    {
+      "platform": "TripAdvisor",
+      "author": "TripAdvisor Reviewer",
+      "rating": 4,
+      "date": "October 2023",
+      "title": "Great neighborhood bar with generous cocktails",
+      "text": "Great neighborhood bar with generous cocktails. The Freaky Freddy is a must-try! Perfect place to relax after work or meet friends on weekends.",
+      "verified": true,
+      "helpful_count": 8
+    },
+    {
+      "platform": "TripAdvisor",
+      "author": "TripAdvisor Reviewer",
+      "rating": 5,
+      "date": "September 2023",
+      "title": "Cozy living room atmosphere",
+      "text": "Love the living room vibe! Vintage furniture, friendly staff, and the green walls create such a welcoming atmosphere. It really feels like coming home.",
+      "verified": true,
+      "helpful_count": 15
+    },
+    {
+      "platform": "TripAdvisor",
+      "author": "TripAdvisor Reviewer",
+      "rating": 4,
+      "date": "August 2023",
+      "title": "Hidden gem in Wedding",
+      "text": "A hidden gem in the Wedding district. The owner Eddy is super friendly and the cocktails are strong and well-made. The Wohnzimmerbar concept works perfectly!",
+      "verified": true,
+      "helpful_count": 10
+    }
+  ],
+  "highlights": [
+    "One of the best breakfast locations in Berlin",
+    "Signature cocktail 'Freaky Freddy' (rum & kiwi)",
+    "Cozy 'Wohnzimmerbar' (living room bar) atmosphere",
+    "Vintage furniture and elegant green walls",
+    "Generous portions and excellent coffee",
+    "Friendly neighborhood gathering spot",
+    "Owner Eddy creates personal connection"
+  ],
+  "awards_recognitions": [
+    "Ranked #5,031 of 6,985 restaurants in Berlin on TripAdvisor",
+    "100% rating for Food, Service, Atmosphere on TripAdvisor",
+    "Featured in local Berlin cafe guides"
+  ],
+  "updated": "2024-10-24"
+}
